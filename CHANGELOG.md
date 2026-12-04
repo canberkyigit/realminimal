@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- New icon: glowing active line and cursor.
+
 ## 1.1.0
 
 - Ships recommended editor and layout settings as defaults.
