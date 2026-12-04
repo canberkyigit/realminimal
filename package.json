@@ -1,0 +1,82 @@
+{
+  "name": "realminimal-theme",
+  "displayName": "REALminimal",
+  "description": "A truly minimal, borderless dark theme with a soft pink accent, plus the editor settings that make it feel complete.",
+  "version": "1.1.0",
+  "publisher": "canberkyigit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/canberkyigit/realminimal"
+  },
+  "bugs": {
+    "url": "https://github.com/canberkyigit/realminimal/issues"
+  },
+  "homepage": "https://github.com/canberkyigit/realminimal#readme",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1b202c",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "minimal",
+    "minimalist",
+    "borderless",
+    "pink",
+    "clean"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "REALminimal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/REALminimal-color-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+      "editor.fontFamily": "'JetBrains Mono', Menlo, Consolas, monospace",
+      "editor.fontLigatures": false,
+      "editor.lineHeight": 1.6,
+      "editor.padding.top": 10,
+      "editor.cursorBlinking": "expand",
+      "editor.cursorSmoothCaretAnimation": "on",
+      "editor.smoothScrolling": true,
+      "editor.scrollbar.verticalScrollbarSize": 8,
+      "editor.scrollbar.horizontalScrollbarSize": 8,
+      "editor.overviewRulerBorder": false,
+      "editor.hideCursorInOverviewRuler": true,
+      "editor.minimap.enabled": false,
+      "editor.stickyScroll.enabled": false,
+      "editor.guides.indentation": false,
+      "editor.glyphMargin": false,
+      "editor.lightbulb.enabled": "off",
+      "editor.inlayHints.enabled": "offUnlessPressed",
+      "editor.renderWhitespace": "none",
+      "editor.formatOnSave": true,
+      "editor.linkedEditing": true,
+      "workbench.experimental.modernUI": false,
+      "workbench.activityBar.location": "top",
+      "workbench.list.smoothScrolling": true,
+      "workbench.panel.showLabels": false,
+      "workbench.editor.decorations.badges": false,
+      "workbench.editor.empty.hint": "hidden",
+      "workbench.tips.enabled": false,
+      "window.title": "${rootName}",
+      "window.commandCenter": false,
+      "explorer.decorations.badges": false,
+      "files.autoSave": "onFocusChange",
+      "terminal.integrated.fontFamily": "'JetBrains Mono', Menlo, Consolas, monospace",
+      "terminal.integrated.cursorStyle": "line",
+      "terminal.integrated.smoothScrolling": true,
+      "terminal.integrated.shellIntegration.decorationsEnabled": "never"
+    }
+  }
+}
